@@ -2,11 +2,11 @@ apiVersion: v2
 description: A helm chart for bulk scan pay processor app
 name: bulk-scan-payment-processor
 home: https://github.com/hmcts/bulk-scan-payment-processor
-version: 0.3.34
+version: 0.3.35
 maintainers:
   - name: HMCTS BSP Team
     email: bspteam@hmcts.net
 dependencies:
   - name: java
-    version: 6.1.1
+    version: 6.1.2
     repository: oci://hmctsprod.azurecr.io/helm
