@@ -203,7 +203,7 @@ dependencies {
 
   implementation group: 'com.google.guava', name: 'guava', version: '33.7.1-jre'
 
-  implementation group: 'com.launchdarkly', name: 'launchdarkly-java-server-sdk', version: '7.14.0'
+  implementation group: 'com.launchdarkly', name: 'launchdarkly-java-server-sdk', version: '7.20.0'
 
   implementation group: 'org.springframework.cloud', name: 'spring-cloud-starter-bootstrap', version: '4.3.3'
 
